@@ -1,0 +1,6 @@
+- [ ] Remove incompatible native modules from package.json
+- [ ] Remove expo-dev-client import from app/_layout.tsx
+- [ ] Remove react-native-get-random-values import from app/_layout.tsx
+- [ ] Remove react-native-reanimated import from app/_layout.tsx
+- [ ] Install dependencies
+- [ ] Test running on Expo Go
